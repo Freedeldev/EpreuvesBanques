@@ -1,0 +1,18 @@
+# Dépendances Node
+node_modules/
+
+# Fichiers secrets
+.env
+
+# Upload fichiers
+backend/uploads/
+
+# Expo
+frontend/.expo/
+frontend/node_modules/
+
+# Logs
+*.log
+
+# Mac
+.DS_Store
