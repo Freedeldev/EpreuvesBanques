@@ -5,7 +5,6 @@ const { MongoClient } = require("mongodb");
 require("dotenv").config();
 console.log("URI =", process.env.MONGO_URI);
 
-
 const app = express();
 
 app.use(cors());
@@ -34,8 +33,9 @@ async function connectDB() {
   }
   console.error("Impossible de se connecter à MongoDB");
 }
-
 connectDB();
+
+
 
 //  Route test
 app.get("/", (req, res) => {
