@@ -1,0 +1,27 @@
+
+
+const express = require('express');
+const dotenv = require('dotenv');
+const connectDB = require('./config/db');
+
+//Chargement des variables d'environnement
+dotenv.config();
+
+//Connexion à la base de données
+connectDB();
+
+const app = express();
+
+//Middleware pour parser le JSON
+app.use(express.json());
+
+/* Routes */
+app.use('/api/auth', require('./routes/auth'));
+app.use('/api/epreuves', require('./routes/epreuves'));
+app.use('/api/notes', require('./routes/notes'));
+
+const PORT = process.env.PORT || 5001;
+
+app.listen(PORT, () => {
+    console.log(`Serveur lancé sur le port ${PORT}`);
+});

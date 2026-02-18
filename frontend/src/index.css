@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+
+    --color-primary:#F7F7F7;
+    --color-background1: #42B347;
+    --color-button: #1C1782;
+    --color-button-hover: #1C1782;
+
+
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        background-color: var(--color-primary);
+        font-family: 'Inter', sans-serif;
+        font-weight: 400;
+    }
+    .font-srif {
+        font-family: 'Merriweather', serif;
+    }
+}
